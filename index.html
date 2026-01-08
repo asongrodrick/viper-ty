@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <h2>My Portfolio</h2>
+    <div class="hamburger" id="hamburger">☰</div>
+    <ul id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="darkModeToggle">🌙</button>
+  </nav>
+
+  <section class="hero" id="hero">
+    <h1>Hello, I'm <span class="highlight">Your Name</span></h1>
+    <p>A passionate Developer | Designer | Freelancer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <img src="https://picsum.photos/200" alt="Profile">
+    <p>
+      Welcome to my portfolio! I am a developer passionate about creating modern, responsive,
+      and user-friendly websites and applications. This site is like my CV, showing my skills,
+      projects, and how to reach me.
+    </p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-bar">
+      <span>HTML</span>
+      <div class="progress"><div data-width="90%"></div></div>
+    </div>
+    <div class="skill-bar">
+      <span>CSS</span>
+      <div class="progress"><div data-width="80%"></div></div>
+    </div>
+    <div class="skill-bar">
+      <span>JavaScript</span>
+      <div class="progress"><div data-width="75%"></div></div>
+    </div>
+    <div class="skill-bar">
+      <span>Python</span>
+      <div class="progress"><div data-width="70%"></div></div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://picsum.photos/500/300" alt="Project">
+        <div class="content">
+          <h3>Project One</h3>
+          <p>A cool project I worked on showcasing my skills.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/501/300" alt="Project">
+        <div class="content">
+          <h3>Project Two</h3>
+          <p>Another amazing project with modern features.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/502/300" alt="Project">
+        <div class="content">
+          <h3>Project Three</h3>
+          <p>This project demonstrates creativity and problem-solving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
